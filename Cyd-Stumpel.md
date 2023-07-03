@@ -26,7 +26,7 @@ Verder vertelde Cyd waar het mis gaat in een website voor toegankelijkheid.
 
 
 # Tips
-Tijdens de presentatie gaf Susan een paar handige tips:
+Tijdens de presentatie gaf Cyd een paar handige tips:
 
 - Voeg ALT tekst toe, bij een afbeelding 
 - "Rethink your default" Reconstrueer je code
