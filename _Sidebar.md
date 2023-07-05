@@ -10,6 +10,7 @@
 - [Hidde de Vries](https://github.com/laibaaac/weekly-nerd/wiki/Hidde-de-Vries)
 - [Level30Wizards](https://github.com/laibaaac/weekly-nerd/wiki/Level30Wizards)
 - [Brian Buwuah](https://github.com/laibaaac/weekly-nerd/wiki/Brian-Buwuah)
+- [Chanel Mepschen](https://github.com/laibaaac/weekly-nerd/wiki/Chanel-Mepschen)
 
 ## Artikelen
 - [NXT Museum](https://github.com/laibaaac/weekly-nerd/wiki/NXT-Museum)
