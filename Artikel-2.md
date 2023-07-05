@@ -1,12 +1,12 @@
-"Hello you there?" "Hmm 🧐 maybe?"
+# "Hello you there?" "Hmm 🧐 maybe?"
 
-# Intro
+## Intro
 Om real time data naar elkaar te kunnen versturen worden er WebSockets gebruikt, je kan basically met elkaar chatten. In dit artikel ga ik vertellen wat WebSockets zijn, hoe je WebSockets in je eigen code kunt gebruiken om realtime communicatie mogelijk te maken.
 
-# Wat zijn WebSockets
+## Wat zijn WebSockets
 WebSockets zijn een soort technologie waarmee webbrowsers en servers direct en continu met elkaar kunnen communiceren. Net als whatsapp kan je tot elkaar praten, daar wordt ook WebSockets gebruikt. De WebSockets stellen de browser en de server in staat om op elk moment berichten naar elkaar te sturen, zonder dat er steeds nieuwe verbindingen moeten worden geopend. Hierdoor kunnen we realtime data uitwislen zonder vertraging.
 
-# Code 
+## Code 
 Ik laat hier zien hoe de WebSockets geïmplementeerd kunnen worden in je code. 
 
 ```javascript
@@ -36,5 +36,5 @@ function verzendBericht(bericht) {
 
 In dit voorbeeld roepen we de WebSockets op. Vervolgens definen we de functies om berichten te verzenden en te ontvangen. Wanneer de verbinding onstaan, wordt het bericht 'Hallo server!' naar de server gestuurd. Als we een bericht van de server ontvangen, wordt het weergegeven door de console.log. 
 
-# Conclusie
+## Conclusie
 WebSockets bieden een eenvoudige en effectieve manier om realtime communicatie mogelijk te maken tussen webbrowsers en servers. Zo kan je makkelijk real time data uitwisseln. Door WebSockets te gebruiken, kunnen we realtime chat-apps, samenwerkingsplatforms en andere interactieve toepassingen bouwen. 
