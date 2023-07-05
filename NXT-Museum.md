@@ -1,4 +1,4 @@
-# NXT Museum 
+# The Fabricant - The Wholeland 
 
 ## Intro 
 Op 15 Mei gingen wij voor het vak Weekly Nerd naar het NXT museum. Het NXT museum heeft als doel om de grenzen van kunst en technologie te verkennen en een platform te bieden voor innovatieve en experimentele kunstvormen.
