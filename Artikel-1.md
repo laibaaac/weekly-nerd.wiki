@@ -31,8 +31,8 @@ Here is an overview:
 
 1. Branching Strategy:
    - Create feature branches for each task or feature.
-   - Use descriptive branch names and follow a naming convention (e.g., feature/my-feature-name).
-   - Avoid working directly on the main branch (e.g., "master" or "main") to prevent conflicts.
+   - Use descriptive branch names and stay consistent to the naming.
+   - Avoid working directly on the main branch to prevent conflicts.
 
 2. Pull Requests:
    - Use pull requests to propose and discuss changes before merging them into the main branch.
@@ -40,7 +40,7 @@ Here is an overview:
    - Resolve conflicts and address feedback through discussions within the pull request.
 
 3. Regular Commits:
-   - Make frequent, granular commits with descriptive commit messages.
+   - Make frequent, small commits with descriptive commit messages.
    - Commit related changes together to maintain a logical progression of the project.
    - Avoid committing large, unrelated changes in a single commit.
 
@@ -63,7 +63,7 @@ Here is an overview:
    - Create a new branch using: `git checkout -b <branch-name>`.
 
 3. Make Changes and Commit:
-   - Open your preferred code editor and make necessary code modifications.
+   - Open your preferred code editor (visual studio on top!) and make necessary code modifications.
    - Save the changes and return to the terminal.
    - Use `git status` to view the modified files.
    - Add the changes to the staging area with: `git add <file-name>` or `git add .` to add all changes.
@@ -72,13 +72,13 @@ Here is an overview:
 4. Push and Open a Pull Request:
    - Push the local branch to the remote repository using: `git push origin <branch-name>`.
    - On the GitHub website, navigate to the repository and your branch.
-   - Click "Compare & pull request" to open a pull request.
-   - Add a title, description, and assign reviewers, then click "Create pull request".
+   - Click `Compare & pull request` to open a pull request.
+   - Add a title, description, and assign reviewers, then click `Create pull request`.
 
 5. Address Feedback and Merge Changes:
    - Reviewers will provide feedback and discuss changes within the pull request.
    - Make necessary updates, commit changes, and push them to the branch.
-   - Once the changes are approved, click "Merge pull request" to merge them into the main branch.
+   - Once the changes are approved, click `Merge pull request` to merge them into the main branch.
 
 ## Conclusion:
 Git is a safe environment for developing collaborative frontend/backend application. Whether you choose to use GitHub Desktop or the command-line interface (CLI), Git offers a powerful set of tools to manage code changes and stimulate teamwork. By following best practices such as effective branching strategies, pull requests, regular commits, and collaborative code review, teams can achieve easy integration of code and efficient version control. Hopefully i could provide you enough information about the Git environment, now stop reading and get to coding!
