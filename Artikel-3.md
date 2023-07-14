@@ -1,25 +1,21 @@
 # I like it Picasso 👩‍🎨🎨
 
-## Intro 
-Tijdens de Weekly Nerd van Servin Nissen (Level30Wizards) werd ik gefascineerd door de HTML-element canvas en WebGL. 
-Hierover wou ik wat meer onderzoeken
-In dit artikel zal ik uitleggen wat het canvas en webGL precies is en hoe je het kan implementeren in je code.
+## Intro
+During a Weekly Nerd by Servin Nissen from Level30Wizards, I was interested in the topic HTML canvas and WebGL. Because of this i decided to research more about this topic. 
+In this article, we will explore what canvas and WebGL are and how they can be implemented in your code to create interactive graphics.
 
 ## Canvas
-Het canvas is een HTML-element waarmee dynamische, interactieve afbeeldingen en animaties kunnen worden gemaakt. Het biedt een leeg gebied waarop je met behulp van JavaScript grafische elementen kunt tekenen. 
-Het canvas kan worden gebruikt voor allerlei toepassingen, variërend van eenvoudige tekeningen tot complexe spelletjes en datavisualisaties.
-
+The canvas is an HTML element that serves as a blank drawing area where you can generate interactive images and animations using JavaScript. It provides a platform that serves to different type of applications, from simple drawings to complex games and data visualizations.
 
 ## WebGL
-WebGL is een API die je kunt gebruiken op het canvas. De API is speciaal ontworpen voor het renderen van 3D- en 2D-graphics in webbrowsers.
-Het maakt gebruik van de grafische kaart van een computer om complexe visuele effecten mogelijk te maken.
+WebGL, an API designed only for rendering 2D and 3D graphics in web browsers, can be used on the canvas to unlock its true potential. WebGL uses the graphics card of a computer to enable the creation of visually stunning and computationally intensive effects.
 
-## Code
-Om WebGL toe te voegen aan het canvas, moet je eerst een WebGL-context oproepen. 
+## Implementing WebGL with Canvas
+To incorporate WebGL into your canvas, you need to acquire a WebGL context. 
 
-Zie hier een voorbeeld:
+Here's an overview how to implement it in your code:
 
-``` HTML
+```HTML
 <canvas id="myCanvas"></canvas>
 ```
 
@@ -28,20 +24,22 @@ const canvas = document.getElementById('myCanvas');
 const gl = canvas.getContext('webgl');
 
 if (!gl) {
-  // Geef een foutmelding als WebGL niet wordt ondersteund
-  alert('WebGL wordt niet ondersteund in deze browser');
+  // Display an error message if WebGL is not supported
+  alert('WebGL is not supported in this browser');
 }
 
-// Voeg hier je WebGL-code toe
+// Your WebGL code goes here
 ```
 
-Zodra je een WebGL-context hebt opgeroepen, kun je gebruikmaken van WebGL-shaders om complexe grafische effecten te creëren. Shaders zijn kleine programma's die op de GPU worden uitgevoerd en worden gebruikt om de weergave van geometrie en pixels te manipuleren. Met shaders kun je kleuren, texturen, verlichting en andere visuele aspecten aanpassen (PS het is zeer wiskundig, ik zou een library hiervoor downloaden). 
+Once you have the WebGL context, you can use WebGL shaders to create visual effects. Shaders are small programs that run on the GPU and let you control how geometry and pixels are rendered. They enable you to customize colors, textures, lighting, and other visual elements. Just remember that shaders involve some math, so using a library can make this A LOT easier for you.
 
-## Conclusie
-Door de combinatie van het canvas en WebGL kan je 3D- en 2D-graphics maken. 
-Door het gebruik van JavaScript en WebGL-shaders kun je makkelijk interactieve visualisaties maken. 
+## Possibilities
+With JavaScript and WebGL shaders, you have the power to create interactive visualizations that captivate your audience and provide immersive experiences.
 
- 
+## Conclusion
+The canvas and WebGL offer a platform for creating dynamic and interactive graphics on the web. By combining the canvas and WebGL, you can create 3D and 2D graphics. Using JavaScript and WebGL shaders, you can easily create interactive visualizations.
 
-
-
+## Sources
+- https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Getting_started_with_WebGL
+- https://docs.unity3d.com/Manual/webgl-canvas-size.html
+- https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
