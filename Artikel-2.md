@@ -1,40 +1,66 @@
 # "Hello you there?" "Hmm 🧐 maybe?"
 
-## Intro
-Om real time data naar elkaar te kunnen versturen worden er WebSockets gebruikt, je kan basically met elkaar chatten. In dit artikel ga ik vertellen wat WebSockets zijn, hoe je WebSockets in je eigen code kunt gebruiken om realtime communicatie mogelijk te maken.
+## Introduction
+Real-time communication has become increasingly important for web applications. Whether it's chat applications, collaborative tools, or live data updates, the need to exchange information instantly between web browsers and servers is crucial.
+WebSockets provide are a solution to provide real-time data. In this Article i will be talking about WebSockets, what they are and how you canimplement them in your code. 
 
-## Wat zijn WebSockets
-WebSockets zijn een soort technologie waarmee webbrowsers en servers direct en continu met elkaar kunnen communiceren. Net als whatsapp kan je tot elkaar praten, daar wordt ook WebSockets gebruikt. De WebSockets stellen de browser en de server in staat om op elk moment berichten naar elkaar te sturen, zonder dat er steeds nieuwe verbindingen moeten worden geopend. Hierdoor kunnen we realtime data uitwislen zonder vertraging.
+## What are WebSockets?
+WebSockets are a technology that allows real-time communication between web browsers and servers (like Whatsapp). WebSockets establish a persistent connection that remains open as long as needed. During the connection real-time data is exchanged, you can build really powerfull applications (like we did during the subject Real time web, in the minor web development)
 
-## Code 
-Ik laat hier zien hoe de WebSockets geïmplementeerd kunnen worden in je code. 
+
+## How Do WebSockets Work?
+WebSockets follow a simple handshake process to establish a connection between the client (web browser) and the server. The handshake begins with an HTTP or HTTPS request sent by the client to the server, expressing its intention to upgrade the connection to a WebSocket.
+
+Once the server approves the upgrade, both the client and the server can start sending messages to each other directly over the WebSocket connection. These messages can be of any format, such as text or data, allowing for data exchange.
+
+WebSockets also support advanced features like multiplexing, where multiple messages can be sent over the same connection, and event-driven communication, where the server can push data to the client without requests.
+
+## Implementing WebSockets in Your Code
+Implementing WebSockets into your web application is quite straightforward. Most modern programming languages provide WebSocket libraries or modules that handle the underlying WebSocket protocol, making it easier for developers to implement real-time communication.
+
+Here is an overview of the implementation in your code:
 
 ```javascript
-// Stap 1: Maak een WebSocket-object en geef de server-URL op
-const socket = new WebSocket('wss://voorbeeldserver.com');
+// Step 1: Create a WebSocket object and provide the server URL
+const socket = new WebSocket('wss://example-server.com');
 
-// Stap 2: Definieer functies om berichten te verzenden en te ontvangen
+// Step 2: Define functions to handle WebSocket events
 socket.onopen = function() {
-  console.log('Verbonden met de server!');
-  socket.send('Hallo server!');
+  console.log('Connected to the server!');
+  socket.send('Hello server!');
 };
 
 socket.onmessage = function(event) {
-  console.log('Bericht ontvangen: ' + event.data);
+  console.log('Message received: ' + event.data);
 };
 
-// Stap 3: Sluit de WebSocket-verbinding wanneer dat nodig is
 socket.onclose = function() {
-  console.log('Verbinding met de server verbroken!');
+  console.log('Connection to the server closed!');
 };
 
-// Stap 4: Verstuur een bericht naar de server
-function verzendBericht(bericht) {
-  socket.send(bericht);
+// Step 3: Send a message to the server
+function sendMessage(message) {
+  socket.send(message);
 }
 ```
 
-In dit voorbeeld roepen we de WebSockets op. Vervolgens definen we de functies om berichten te verzenden en te ontvangen. Wanneer de verbinding onstaan, wordt het bericht 'Hallo server!' naar de server gestuurd. Als we een bericht van de server ontvangen, wordt het weergegeven door de console.log. 
+In this example, we create a WebSocket object by providing the server URL. We define functions to handle various WebSocket events, such as `onopen`, `onmessage`, and `onclose`. When the connection is established, we send a message to the server, and if we receive a message from the server, we display it using `console.log()`. The `sendMessage()` function allows sending messages to the server.
 
-## Conclusie
-WebSockets bieden een eenvoudige en effectieve manier om realtime communicatie mogelijk te maken tussen webbrowsers en servers. Zo kan je makkelijk real time data uitwisseln. Door WebSockets te gebruiken, kunnen we realtime chat-apps, samenwerkingsplatforms en andere interactieve toepassingen bouwen. 
+## Advantages of WebSockets
+WebSockets offer several advantages over traditional polling or long-polling techniques for real-time communication:
+
+1. **Efficiency**: WebSockets eliminate the need for continuous requests, reducing unnecessary network traffic and server load. The persistent connection allows for instant data transfer.
+
+2. **Real-time Updates**: With WebSockets, updates are delivered to clients in real-time, providing instant data synch on multiple devices or users.
+
+3. **Bi-directional Communication**: WebSockets provides seamless bidirectional communication, allowing both the client and server to initiate data transfer at any time.
+
+4. **Low Latency**: WebSockets minimize latency by eliminating the overhead associated with establishing new connections for each request. This makes them ideal for applications that require instant data exchange.
+
+## Conclusion
+WebSockets provide a simple and effective way to enable real-time communication between web browsers and servers. They allow for easy exchange of real-time data. By using WebSockets, we can build real-time chat apps, collaboration platforms, and other interactive applications.
+
+## Sources
+- https://developer.mozilla.org/en-US/docs/Web/API/WebSocket
+- https://www.geeksforgeeks.org/what-is-web-socket-and-how-it-is-different-from-the-http/
+- https://medium.com/neocoast/websockets-a-brief-explanation-and-practical-use-d60d724c1b39 
