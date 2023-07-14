@@ -2,7 +2,7 @@
 
 ## Intro:
 Working on frontend/backend applications collaboratively requires an efficient version control to ensure integration of code changes from multiple contributors. During the projects we have been using Github, to store our code and also work on collaborative projects. 
-We had also a weekly nerd from Chanel Mepschen, she told us how they use git (ofcourse it can be used differently) and how they work together on git. This made me more interested in this subject, because before i started the minor, I did not know how to use git the correct way and have grown since then. 
+We had also a weekly nerd from Chanel Mepschen, she told us how they use git (ofcourse it can be used differently) and how they work together on git. This made me more interested in this subject. Before i started the minor, I did not know how to use git the correct way and have grown since then. 
 In this article i will display the best practices for working with Git in a team setting, allowing users to choose between GitHub Desktop or the command-line interface (CLI) (The terminal) for their Git operations. 
 
 ## Understanding Git:
